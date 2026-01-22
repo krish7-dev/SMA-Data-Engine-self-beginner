@@ -1,0 +1,69 @@
+# === Maven / Gradle ===
+target/
+build/
+!.mvn/wrapper/maven-wrapper.jar
+
+# === Logs ===
+*.log
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+
+# === IntelliJ IDEA ===
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# === VS Code ===
+.vscode/
+
+# === Eclipse ===
+.project
+.classpath
+.settings/
+.factorypath
+
+# === NetBeans ===
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# === Java ===
+*.class
+
+# === Spring Boot ===
+*.jar
+*.war
+*.ear
+*.pid
+spring.log
+
+# === Application secrets ===
+application-local.yml
+application-local.properties
+application-prod.yml
+application-prod.properties
+.env
+
+# === Test reports ===
+/surefire-reports/
+/failsafe-reports/
+
+# === Coverage ===
+/coverage/
+/jacoco.exec
+
+# === Temp files ===
+tmp/
+*.tmp
+*.swp
+*.swo
+
+# === Docker ===
+*.env
+docker-compose.override.yml
